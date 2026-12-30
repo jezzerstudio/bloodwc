@@ -1,0 +1,6 @@
+Package {
+    name: "bloodwc"
+    version: "0.1.0"
+    entry: "bloodwc.main"
+    ffi: Ffi {}
+}
